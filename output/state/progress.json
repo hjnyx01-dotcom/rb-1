@@ -6,16 +6,17 @@
     8443,
     2083,
     2053,
-    2087
+    2087,
+    2096
   ],
   "stats": {
-    "open": 99604,
-    "in_range": 198,
-    "verified": 198
+    "open": 121867,
+    "in_range": 12791,
+    "verified": 8908
   },
   "fingerprint": "f10f0e1e7dc172b1a0067ed616cfcf13d730a599",
   "total": 349696,
   "round_started": "2026-12-05 18:15:18",
-  "port": 2087,
-  "updated": "2026-12-05 19:22:50"
+  "port": 2096,
+  "updated": "2026-12-05 19:41:38"
 }
