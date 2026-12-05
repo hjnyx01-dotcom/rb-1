@@ -4,16 +4,17 @@
   "done_ports": [
     443,
     8443,
-    2083
+    2083,
+    2053
   ],
   "stats": {
-    "open": 94039,
-    "in_range": 154,
-    "verified": 154
+    "open": 100075,
+    "in_range": 253,
+    "verified": 253
   },
   "fingerprint": "f10f0e1e7dc172b1a0067ed616cfcf13d730a599",
   "total": 349696,
   "round_started": "2026-12-05 18:15:18",
-  "port": 2083,
-  "updated": "2026-12-05 18:51:40"
+  "port": 2053,
+  "updated": "2026-12-05 19:06:39"
 }
